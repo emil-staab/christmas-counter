@@ -1,3 +1,4 @@
 # Normalize EOL for all files that Git considers text files.
 * text=auto eol=lf
+C:/Users/Emil[[:space:]]Staab/Documents/christmas-counter/Christmas[[:space:]]Counter.exe filter=lfs diff=lfs merge=lfs -text
 *.exe filter=lfs diff=lfs merge=lfs -text
